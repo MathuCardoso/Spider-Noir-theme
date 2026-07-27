@@ -10,7 +10,7 @@
     "name": "spider-noir-theme",
     "displayName": "Spider Noir Darker Theme",
     "description": "A deep black, crimson and blue-gray VS Code color theme",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "publisher": "MatheusCardoso",
     "license": "MIT",
     "icon": "images/icon.png",
@@ -38,7 +38,7 @@
             {
                 "label": "Spider Noir Darker",
                 "uiTheme": "vs-dark",
-                "path": "./themes/spider-noir-darker-color-theme.json"
+                "path": "./themes/spider-noir-dark-color-theme.json"
             }
         ]
     },
