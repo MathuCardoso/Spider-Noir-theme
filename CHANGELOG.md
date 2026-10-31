@@ -1,13 +1,21 @@
 # Changelog
 
+## 0.1.3
+
+### Added
+- Added the **Spider Noir Darker** theme, a pure black (`#000000`) variant of the editor, side bar and activity bar backgrounds.
+
+### Changed
+- Renamed the existing theme from "Spider Noir Darker" to **Spider Noir Dark**, which keeps its `#050608` background.
+- The extension now contributes two themes: Spider Noir Dark and Spider Noir Darker.
+
 ## 0.1.2
 
 ### Fixed
 - Fixed preview image in the README.
 - Updated changelog.
-  
-- ### Changed
 
+### Changed
 - Removed Vue-specific syntax rules.
 - Simplified syntax highlighting to rely on generic TextMate and semantic tokens.
 - Improved consistency and maintainability across different languages.
