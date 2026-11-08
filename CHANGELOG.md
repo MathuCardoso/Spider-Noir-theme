@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.4
+
+### Changed
+- Deepened the **Spider Noir Darker** theme to pure black (`#000000`) for the editor group background, menu, panel and terminal, matching the rest of the pure black UI.
+
 ## 0.1.3
 
 ### Added
