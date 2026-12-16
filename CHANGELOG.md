@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.6
+
+### Changed
+- Updated the README to document all three included themes and added a GitHub Sponsors banner.
+
 ## 0.1.5
 
 ### Added
