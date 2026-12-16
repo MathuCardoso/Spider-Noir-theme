@@ -44,6 +44,12 @@ Before publishing, replace the `publisher` field in `package.json` with your exa
 npm run publish
 ```
 
+<p align="center">
+  <a href="https://github.com/sponsors/MathuCardoso">
+    <img src="images/sponsor-banner.png" alt="Support Spider Noir Darker on GitHub Sponsors" width="100%">
+  </a>
+</p>
+
 ## License
 
 MIT
