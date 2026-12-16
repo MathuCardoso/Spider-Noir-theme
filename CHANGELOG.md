@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.5
+
+### Added
+- Added **Spider Noir Darker Minimal**, a more restrained, near-monochrome variant that retains crimson accents.
+
 ## 0.1.4
 
 ### Changed
